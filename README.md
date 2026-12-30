@@ -1,11 +1,15 @@
 # Hi, I'm Daniel
 
-I'm CTO at Stronghold Asset Management, in Madrid, where my team builds the platform the company runs on.
-Our business is private real estate lending. I have been writing software since 2007, mostly in PHP and Symfony, as a
-developer, as a founder and now as a CTO.
+I build the software that companies run on, and I have done it from three seats: developer, founder and CTO.
 
-Before Stronghold I founded and ran [DEVTIA](https://devtia.com) (2016 to 2021), a small company that built custom
-CRMs, ERPs and learning platforms. I also founded PHPMad, the Madrid PHP user group, which ran from 2011 to 2019.
+Today I'm CTO at Stronghold Asset Management, a real estate credit and investment firm in Madrid. I lead its internal
+platform for loan management, asset tracking and real-time reporting, and I work on bringing AI into the daily work of
+the company.
+
+Before that I founded and ran [DEVTIA](https://devtia.com) (2016 to 2021), a small company that built custom CRMs, ERPs
+and learning platforms. I started writing software in 2007, mostly in PHP and Symfony, and worked as a developer at
+Mitula and Bodaclick and as a team lead at RadMas. I also founded PHPMad, the Madrid PHP user group, which ran from 2011
+to 2019.
 
 **Code**
 
@@ -26,7 +30,7 @@ CRMs, ERPs and learning platforms. I also founded PHPMad, the Madrid PHP user gr
   2010 to 2019, on PHP, Symfony, Linux and working as a developer.
 - [DEVTIA blog](https://github.com/devtia/devtia.com/tree/main/archive): how we ran a software company, from hiring to
   closing it, and a series on clean code.
-- [Bestias del desarrollo](https://www.youtube.com/c/bestias_del_desarrollo/): short videos on clean code and
-  refactoring.
+- [Bestias del desarrollo](https://www.youtube.com/c/bestias_del_desarrollo/): 17 short videos on clean code
+  and good practices.
 
 The best place to reach me is [LinkedIn](https://www.linkedin.com/in/desarrolla2/).
